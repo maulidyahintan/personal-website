@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0a0e27;
+  --background: #000000;
   --foreground: #e0e0e0;
   --text-primary: #ffffff;
   --text-secondary: #b0b0b0;
@@ -76,7 +76,6 @@ body {
 a {
   color: var(--text-primary);
   text-decoration: none;
-  border-bottom: 2px solid var(--accent);
   transition: all 0.3s ease;
   display: inline-block;
 }
