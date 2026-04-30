@@ -19,6 +19,54 @@ export const projects: Project[] = [
     image: "/images/projects/copilotmini.png",
   },
   {
+    name: "Company Platform (eSuite)",
+    description:
+      "The integrated DMS platform designed for operational efficiency and sustainable growth.",
+    tech: ["Next.js", "Tailwind CSS", "TypeScript", "React Query", "Firebase", "SonarQube", "React Testing Library", "Jest", "React Context"],
+    year: "2025",
+    link: "https://edot.id/id/products/esuite",
+  },
+  {
+    name: "Company Platform (eWork) - web",
+    description:
+      "Sales Force Automation (SFA) platform to streamline sales processes and improve conversion through efficient workflows and real-time insights.",
+    tech: ["Next.js", "Tailwind CSS", "TypeScript", "React Query", "Firebase", "SonarQube", "React Testing Library", "Jest", "React Context"],
+    year: "2025",
+    link: "https://edot.id/id/products/ework",
+  },
+  {
+    name: "eHashtag - web",
+    description:
+      "Web-based real-time chat application inspired by modern messaging platforms, enabling seamless communication through instant messaging, media sharing, and location sending.",
+    tech: ["Next.js", "Tailwind CSS", "TypeScript", "Apollo Client", "Socket.IO", "React Google Maps", "Axios", "Redux Persist"],
+    year: "2024",
+    // link: "https://edot.id/id/products/ework",
+  },
+  {
+    name: "eDOT SuperApp",
+    description:
+      "Mobile super app that integrates multiple features into a single platform, including e-commerce, food ordering, messaging, and entertainment.",
+    tech: ["React Native", "TypeScript", "Axios", "Firebase", "Appcenter", "Redux", "Socket.IO", "Jest"],
+    year: "2022-2023",
+    // link: "https://edot.id/id/products/ework",
+  },
+  {
+    name: "eLog Driver App",
+    description:
+      "Mobile application for tracking driver partners in real-time, enabling efficient monitoring of locations, routes, and delivery status.",
+    tech: ["React Native", "TypeScript", "Axios", "Firebase", "Appcenter", "Redux", "Socket.IO", "Jest", "Google Maps API"],
+    year: "2022",
+    // link: "https://edot.id/id/products/ework",
+  },
+  {
+    name: "eLog Website",
+    description:
+      "Company profile website to present business information, services, and brand identity in a professional and engaging way.",
+    tech: ["React", "JavaScript", "CSS"],
+    year: "2022",
+    image: "/images/projects/elog_web.png",
+  },
+  {
     name: "Go Grocery",
     description:
       "Go Grocery is E-groceries platform use automation services for payment. It use barcode scan and e-payment for the process. (Mobile App Customer, Web CMS)",
