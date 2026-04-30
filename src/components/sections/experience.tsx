@@ -5,13 +5,13 @@ export function ExperienceSection() {
         <section id="experience" className="px-8 md:px-16 py-20">
             <div className="max-w-4xl">
                 <h2 className="display-title text-4xl md:text-5xl font-bold mb-12">Experience</h2>
-                <div className="space-y-12">
+                <div className="group/experience space-y-12">
                     {experiences.map((exp) => (
                         <a key={exp.href}
                             href={exp.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={exp.href} className="group border-l border-accent p-4 cursor-pointer hover:bg-gray-900 transition-colors duration-300">
+                            aria-label={exp.href} className="group border-l border-accent p-4 cursor-pointer hover:bg-gray-900 transition-all duration-300 group-has-[*:hover]/experience:opacity-40 hover:opacity-100!">
                             <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
                                 <div>
                                     <h3 className="text-2xl font-semibold flex items-center gap-2">

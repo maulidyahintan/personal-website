@@ -1,6 +1,6 @@
 export function AboutSection() {
     return (
-        <section id="about" className="px-8 md:px-16 py-20">
+        <section id="about" className="px-8 md:px-16 py-20 border-b border-border">
             <div className="max-w-4xl">
                 <h2 className="display-title text-4xl md:text-5xl font-bold mb-12">About</h2>
                 <div className="prose prose-invert max-w-none">

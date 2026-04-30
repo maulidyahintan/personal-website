@@ -28,7 +28,11 @@ export function HeroSection() {
             (entries) => {
                 const visibleEntry = entries
                     .filter((entry) => entry.isIntersecting)
-                    .sort((entryA, entryB) => entryB.intersectionRatio - entryA.intersectionRatio)[0];
+                    .sort(
+                        (entryA, entryB) =>
+                            entryB.intersectionRect.height - entryA.intersectionRect.height ||
+                            Math.abs(entryA.boundingClientRect.top) - Math.abs(entryB.boundingClientRect.top),
+                    )[0];
 
                 if (visibleEntry?.target.id) {
                     setActiveSection(visibleEntry.target.id);
@@ -37,7 +41,7 @@ export function HeroSection() {
             {
                 root: scrollContainer,
                 rootMargin: "-18% 0px -55% 0px",
-                threshold: [0.2, 0.35, 0.5, 0.7],
+                threshold: [0, 0.1, 0.2, 0.35, 0.5],
             },
         );
 
