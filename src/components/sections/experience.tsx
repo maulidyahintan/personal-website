@@ -1,12 +1,24 @@
+"use client";
+
+import { useMemo, useState } from "react";
 import { experiences } from "@/data/experiences";
 
+const DEFAULT_VISIBLE_EXPERIENCES = 2;
+
 export function ExperienceSection() {
+    const [showAllExperiences, setShowAllExperiences] = useState(false);
+
+    const visibleExperiences = useMemo(
+        () => (showAllExperiences ? experiences : experiences.slice(0, DEFAULT_VISIBLE_EXPERIENCES)),
+        [showAllExperiences],
+    );
+
     return (
         <section id="experience" className="px-8 md:px-16 py-20">
             <div className="max-w-4xl">
                 <h2 className="display-title text-4xl md:text-5xl font-bold mb-12">Experience</h2>
-                <div className="group/experience space-y-12">
-                    {experiences.map((exp) => (
+                <div id="experiences-list" className="group/experience space-y-12">
+                    {visibleExperiences.map((exp) => (
                         <a key={exp.href}
                             href={exp.href}
                             target="_blank"
@@ -52,6 +64,17 @@ export function ExperienceSection() {
                             </div>
                         </a>
                     ))}
+                </div>
+                <div className="mt-8 flex justify-center">
+                    <button
+                        type="button"
+                        onClick={() => setShowAllExperiences((previousState) => !previousState)}
+                        className="mono border border-border px-5 py-2 text-xs uppercase tracking-wider text-text-secondary transition-colors duration-300 hover:border-accent hover:text-accent"
+                        aria-expanded={showAllExperiences}
+                        aria-controls="experiences-list"
+                    >
+                        {showAllExperiences ? "Show less experiences" : "Show all experiences"}
+                    </button>
                 </div>
             </div>
         </section>
