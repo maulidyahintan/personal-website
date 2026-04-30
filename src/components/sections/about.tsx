@@ -2,6 +2,7 @@ export function AboutSection() {
     return (
         <section id="about" className="px-8 md:px-16 py-20">
             <div className="max-w-4xl">
+                <h2 className="display-title text-4xl md:text-5xl font-bold mb-12">About</h2>
                 <div className="prose prose-invert max-w-none">
                     <p className="text-md text-text-secondary mb-6 leading-relaxed">
                         I’m a frontend developer with 5 years of experience building modern web and mobile applications—driven by a passion for creating products that are not only functional, but also meaningful and beautifully crafted.</p>

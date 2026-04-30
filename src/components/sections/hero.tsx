@@ -7,7 +7,7 @@ const navItems = [
     { href: "#about", label: "About" },
     { href: "#experience", label: "Experience" },
     { href: "#projects", label: "Projects" },
-    { href: "#writing", label: "Writing" },
+    { href: "#footer", label: "Work With Me" },
 ];
 
 export function HeroSection() {
@@ -57,7 +57,7 @@ export function HeroSection() {
     return (
         <header className="flex flex-1 flex-col justify-center px-8 py-12 md:px-16 lg:py-16">
             <div className="max-w-4xl">
-                <p className="mono text-accent text-sm mb-4">Frontend Engineer</p>
+                <p className="mono text-accent text-md mb-4">Frontend Engineer</p>
                 <h1 className="display-title text-5xl md:text-6xl lg:text-7xl font-bold mb-8 leading-tight">
                     Maulidyah Intan
                 </h1>
@@ -98,8 +98,16 @@ export function HeroSection() {
                         <a
                             key={link.label}
                             href={link.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            target={link.openInNewTab ? "_blank" : undefined}
+                            rel={link.openInNewTab ? "noopener noreferrer" : undefined}
+                            onClick={(event) => {
+                                if (!link.onClick) {
+                                    return;
+                                }
+
+                                event.preventDefault();
+                                link.onClick();
+                            }}
                             aria-label={link.label}
                             className="text-text-secondary hover:text-accent transition-colors duration-200"
                         >

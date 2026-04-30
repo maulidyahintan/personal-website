@@ -11,6 +11,15 @@ export const experiences: Experience[] = [
     href: "https://edot.id/id"
   },
   {
+    role: "Fullstack JavaScript Immersive",
+    company: "Hacktiv8 Indonesia",
+    period: "Feb 2021 - May 2021",
+    description:
+      "Completed an intensive Full Stack JavaScript bootcamp, covering fundamental to advanced concepts in both frontend and backend development. Learned core JavaScript principles and progressed to building full-stack applications, including web and mobile apps. Gained hands-on experience in developing real-world projects, from designing user interfaces to implementing backend logic and APIs. Successfully delivered multiple final projects, demonstrating the ability to build end-to-end applications and apply best practices in modern software development.",
+    tech: ["JavaScript", "Node.js", "Express", "MongoDB", "VueJS", "React Native", "React", "Redux", "Apollo Client", "Apollo Server", "JQuery", "GraphQL", "Redis", "TDD(Jest, Supertest)", "Microservices", "HTML", "CSS"],
+    href: "https://www.hacktiv8.com"
+  },
+  {
     role: "IT Support",
     company: "PT Ecommerce Jasa Informatika (PrintYuk)",
     period: "Dec 2019 - Jan 2021",

@@ -1,12 +1,19 @@
 import { EmailIcon } from "@/components/icons/EmailIcon";
 import { GitHubIcon } from "@/components/icons/GitHubIcon";
 import { LinkedInIcon } from "@/components/icons/LinkedInIcon";
-import { TwitterIcon } from "@/components/icons/TwitterIcon";
+import { DownloadIcon } from "@/components/icons/DownloadIcon";
+import { CV_FILE_PATH, downloadCV } from "@/lib/download-cv";
 import type { SocialLink } from "@/data/types";
 
 export const socialLinks: SocialLink[] = [
-  { href: "https://github.com", label: "GitHub", icon: <GitHubIcon /> },
-  { href: "https://linkedin.com", label: "LinkedIn", icon: <LinkedInIcon /> },
-  { href: "https://twitter.com", label: "Twitter", icon: <TwitterIcon /> },
-  { href: "mailto:hello@example.com", label: "Email", icon: <EmailIcon /> },
+  { href: "https://github.com/maulidyahintan/", label: "GitHub", icon: <GitHubIcon />, openInNewTab: true },
+  { href: "https://www.linkedin.com/in/maulidyahintan/", label: "LinkedIn", icon: <LinkedInIcon />, openInNewTab: true },
+  { href: "mailto:maulyintan88@gmail.com", label: "Email", icon: <EmailIcon />, openInNewTab: true },
+  {
+    href: CV_FILE_PATH,
+    label: "Download CV",
+    icon: <DownloadIcon />,
+    onClick: downloadCV,
+    openInNewTab: false,
+  },
 ];

@@ -4,6 +4,7 @@ export function ExperienceSection() {
     return (
         <section id="experience" className="px-8 md:px-16 py-20">
             <div className="max-w-4xl">
+                <h2 className="display-title text-4xl md:text-5xl font-bold mb-12">Experience</h2>
                 <div className="space-y-12">
                     {experiences.map((exp) => (
                         <a key={exp.href}
