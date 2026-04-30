@@ -1,0 +1,58 @@
+import { experiences } from "@/data/experiences";
+
+export function ExperienceSection() {
+    return (
+        <section id="experience" className="px-8 md:px-16 py-20">
+            <div className="max-w-4xl">
+                <div className="space-y-12">
+                    {experiences.map((exp) => (
+                        <a key={exp.href}
+                            href={exp.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={exp.href} className="group border-l border-accent p-4 cursor-pointer hover:bg-gray-900 transition-colors duration-300">
+                            <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
+                                <div>
+                                    <h3 className="text-2xl font-semibold flex items-center gap-2">
+                                        <span>{exp.role}</span>
+                                        <span
+                                            aria-hidden="true"
+                                            className="inline-flex text-text-secondary transition-all duration-300 group-hover:text-accent group-hover:-translate-y-1 group-hover:scale-125"
+                                        >
+                                            <svg
+                                                xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                strokeWidth="2"
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                                className="h-4 w-4"
+                                            >
+                                                <path d="M7 17L17 7" />
+                                                <path d="M8 7h9v9" />
+                                            </svg>
+                                        </span>
+                                    </h3>
+                                    <p className="text-text-primary text-sm mt-1">{exp.company}</p>
+                                </div>
+                                <span className="mono text-text-secondary text-sm whitespace-nowrap">{exp.period}</span>
+                            </div>
+                            <p className="text-text-secondary mb-4">{exp.description}</p>
+                            <div className="flex flex-wrap gap-2">
+                                {exp.tech.map((tech) => (
+                                    <span
+                                        key={tech}
+                                        className="mono text-xs text-text-secondary border border-border px-3 py-1 rounded"
+                                    >
+                                        {tech}
+                                    </span>
+                                ))}
+                            </div>
+                        </a>
+                    ))}
+                </div>
+            </div>
+        </section>
+    );
+}

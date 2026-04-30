@@ -82,7 +82,7 @@ export function HeroSection() {
                                                 }`}
                                         />
                                         <span
-                                            className={`transition-colors duration-300 ease-out ${isActive ? "text-accent" : "group-hover:text-text-primary"}`}
+                                            className={`transition-colors duration-300 ease-out ${isActive ? "text-accent" : "text-text-primary group-hover:text-accent"}`}
                                         >
                                             {item.label}
                                         </span>

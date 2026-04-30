@@ -58,14 +58,14 @@ body {
   height: 100%;
   pointer-events: none;
   z-index: 0;
-  background:
+  /* background:
     radial-gradient(
-      280px circle at var(--cursor-x) var(--cursor-y),
-      rgba(125, 211, 252, 0.3),
-      rgba(56, 189, 248, 0.18) 38%,
-      rgba(14, 165, 233, 0.08) 58%,
-      transparent 76%
-    );
+      320px circle at var(--cursor-x) var(--cursor-y),
+      rgba(3, 58, 116, 0.08),
+      rgba(255, 255, 255, 0.08) 20%,
+      rgba(254, 254, 254, 0.03) 70%,
+      transparent 90%
+    ); */
 }
 
 .cursor-glow > * {
