@@ -14,9 +14,14 @@ const monoFont = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Frontend Engineer",
+  title: "Maulidyah Intan",
   description:
     "I build accessible, pixel-perfect experiences for the web. Explore my work in frontend development, design systems, and web accessibility.",
+  icons: {
+    icon: "/favicon-m.svg",
+    shortcut: "/favicon-m.svg",
+    apple: "/favicon-m.svg",
+  },
 };
 
 export default function RootLayout({
