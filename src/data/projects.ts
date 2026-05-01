@@ -44,13 +44,28 @@ export const projects: Project[] = [
     image: "/images/projects/chat_desktop.png",
   },
   {
+    name: "Zeus SuperApp (Web Admin Dashboard)",
+    description:
+      "A web-based admin dashboard for managing super app operations, including content, users, campaigns, and platform policies. Designed to streamline workflows with centralized control, real-time updates, and an intuitive interface.",
+    tech: ["Next.js", "RadixUI", "Tailwind CSS", "React Testing Library"],
+    year: "2023",
+    image: "/images/projects/zeus_superapp.png",
+  },
+  {
     name: "eDOT SuperApp",
     description:
       "Mobile super app that integrates multiple features into a single platform, including e-commerce, food ordering, messaging, and entertainment.",
     tech: ["React Native", "TypeScript", "Axios", "Firebase", "Appcenter", "Redux", "Socket.IO", "Jest"],
     year: "2022-2023",
-    // link: "https://edot.id/id/products/ework",
     image: "/images/projects/mobile_superapp.png",
+  },
+  {
+    name: "eLog Hermes (Web Admin Dashboard)",
+    description:
+      "Built an internal admin dashboard to manage operational workflows, including driver management, pricing configuration, management, report and real-time monitoring.",
+    tech: ["React", "RadixUI", "Google Maps API", "Jest", "Socket.IO"],
+    year: "2022",
+    image: "/images/projects/elog_hermes.png",
   },
   {
     name: "eLog Driver App",
@@ -66,7 +81,7 @@ export const projects: Project[] = [
     description:
       "Company profile website to present business information, services, and brand identity in a professional and engaging way.",
     tech: ["React", "JavaScript", "CSS"],
-    year: "2022",
+    year: "2021",
     image: "/images/projects/elog_website.png",
   },
   {

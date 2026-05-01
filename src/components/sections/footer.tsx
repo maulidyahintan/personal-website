@@ -18,16 +18,16 @@ export function FooterSection() {
                   target={link.openInNewTab ? "_blank" : undefined}
                   rel={link.openInNewTab ? "noopener noreferrer" : undefined}
                   onClick={(event) => {
-                    if (!link.onClick) {
-                      return;
-                    }
-
+                    if (!link.onClick) return;
                     event.preventDefault();
                     link.onClick();
                   }}
                   className="text-sm hover:text-accent transition"
                 >
-                  {link.label}
+                  <div className="flex items-center gap-2">
+                    <span>{link.icon}</span>
+                    <span>{link.label}</span>
+                  </div>
                 </a>
               ))}
             </div>
