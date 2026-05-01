@@ -135,11 +135,11 @@ export function ProjectsSection() {
             onClick={() => setActiveImage(null)}
             aria-label="Close image preview"
           />
-          <div className="relative z-10 w-full max-w-5xl overflow-hidden rounded-lg border border-border bg-background">
+          <div className="relative z-10 flex w-full max-w-4xl flex-col max-h-[85vh] overflow-y-auto rounded-lg border border-border bg-background">
             <button
               type="button"
               onClick={() => setActiveImage(null)}
-              className="absolute right-3 top-3 z-10 rounded border border-border bg-background/80 px-2 py-1 text-xs text-text-secondary transition-colors hover:border-accent hover:text-accent"
+              className="sticky right-3 top-3 z-20 self-end rounded border border-border bg-background/80 px-2 py-1 text-xs text-text-secondary transition-colors hover:border-accent hover:text-accent"
               aria-label="Close image preview"
             >
               Close
@@ -149,7 +149,7 @@ export function ProjectsSection() {
               alt={activeImage.alt}
               width={1600}
               height={900}
-              className="h-auto max-h-[85vh] w-full object-contain"
+              className="h-auto w-full object-contain"
             />
           </div>
         </dialog>

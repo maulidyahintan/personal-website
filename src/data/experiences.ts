@@ -31,7 +31,7 @@ export const experiences: Experience[] = [
   {
     role: "Graphic Designer",
     company: "PT Yellow Printing (JakartaCetak.com)",
-    period: "Aug 2015 - Dec 2019",
+    period: "Aug 2014 - Dec 2019",
     description:
       "Designed various 2D printed materials including brochures, leaflets, books, calendars, banners, and other promotional assets. Created print-ready mockups and dummies as production guides to ensure accuracy before mass printing. Performed layout montage and handled color approval directly on printing machines to maintain color consistency and high-quality output. Supervised the entire production process—from pre-press to final output—ensuring all printed materials met the approved design specifications.",
     tech: ["Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "CorelDRAW", "Freehand", "Adobe Acrobat", "MS Office"],

@@ -7,8 +7,7 @@ export const projects: Project[] = [
       "A conversational web application powered by Google Gemini API, enabling users to interact with an AI assistant in real time.",
     tech: ["Next.js", "Tailwind CSS", "Google Gemini API", "ExpressJS"],
     year: "2026",
-    image: "/images/projects/chatbot.png",
-    link: "https://edot.id/id"
+    image: "/images/projects/gemini_chat_bot.png",
   },
   {
     name: "Smart CLI Agent",
@@ -16,7 +15,7 @@ export const projects: Project[] = [
       "A terminal-based AI assistant that allows users to communicate with AI directly from the command line",
     tech: ["Claude Agent SDK", "Warp Oz", "Node.js"],
     year: "2026",
-    image: "/images/projects/copilotmini.png",
+    image: "/images/projects/smart_cli_agent.png",
   },
   {
     name: "Company Platform (eSuite)",
@@ -25,6 +24,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "Tailwind CSS", "TypeScript", "React Query", "Firebase", "SonarQube", "React Testing Library", "Jest", "React Context"],
     year: "2025",
     link: "https://edot.id/id/products/esuite",
+    image: "/images/projects/esuite.jpg",
   },
   {
     name: "Company Platform (eWork) - web",
@@ -33,14 +33,15 @@ export const projects: Project[] = [
     tech: ["Next.js", "Tailwind CSS", "TypeScript", "React Query", "Firebase", "SonarQube", "React Testing Library", "Jest", "React Context"],
     year: "2025",
     link: "https://edot.id/id/products/ework",
+    image: "/images/projects/ework.png",
   },
   {
-    name: "eHashtag - web",
+    name: "eDOT Chat Desktop",
     description:
       "Web-based real-time chat application inspired by modern messaging platforms, enabling seamless communication through instant messaging, media sharing, and location sending.",
     tech: ["Next.js", "Tailwind CSS", "TypeScript", "Apollo Client", "Socket.IO", "React Google Maps", "Axios", "Redux Persist"],
     year: "2024",
-    // link: "https://edot.id/id/products/ework",
+    image: "/images/projects/chat_desktop.png",
   },
   {
     name: "eDOT SuperApp",
@@ -49,6 +50,7 @@ export const projects: Project[] = [
     tech: ["React Native", "TypeScript", "Axios", "Firebase", "Appcenter", "Redux", "Socket.IO", "Jest"],
     year: "2022-2023",
     // link: "https://edot.id/id/products/ework",
+    image: "/images/projects/mobile_superapp.png",
   },
   {
     name: "eLog Driver App",
@@ -57,6 +59,7 @@ export const projects: Project[] = [
     tech: ["React Native", "TypeScript", "Axios", "Firebase", "Appcenter", "Redux", "Socket.IO", "Jest", "Google Maps API"],
     year: "2022",
     // link: "https://edot.id/id/products/ework",
+    image: "/images/projects/driver_apps.png",
   },
   {
     name: "eLog Website",
@@ -64,7 +67,7 @@ export const projects: Project[] = [
       "Company profile website to present business information, services, and brand identity in a professional and engaging way.",
     tech: ["React", "JavaScript", "CSS"],
     year: "2022",
-    image: "/images/projects/elog_web.png",
+    image: "/images/projects/elog_website.png",
   },
   {
     name: "Go Grocery",
