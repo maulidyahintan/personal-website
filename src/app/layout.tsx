@@ -18,9 +18,11 @@ export const metadata: Metadata = {
   description:
     "I build accessible, pixel-perfect experiences for the web. Explore my work in frontend development, design systems, and web accessibility.",
   icons: {
-    icon: "/favicon-m.svg",
-    shortcut: "/favicon-m.svg",
-    apple: "/favicon-m.svg",
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon-m.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/favicon.ico",
   },
 };
 
