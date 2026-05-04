@@ -80,7 +80,7 @@ export const projects: Project[] = [
     name: "eLog Website",
     description:
       "Company profile website to present business information, services, and brand identity in a professional and engaging way.",
-    tech: ["React", "JavaScript", "CSS"],
+    tech: ["React", "JavaScript", "CSS", "Responsive Web Design", "Radix UI"],
     year: "2021",
     image: "/images/projects/elog_website.png",
   },
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     name: "Go Grocery",
     description:
       "Go Grocery is E-groceries platform use automation services for payment. It use barcode scan and e-payment for the process. (Mobile App Customer, Web CMS)",
-    tech: ["React Native", "Redux", "Async Storage", "Barcode Scanner", "Expo", "React", "Redux", "axios", "Amazon S3 EC2 & RDS", "Axios", "Bcrypt", "Cors", "ExpressJS", "Google-auth-library", "JWT", "PostgreSQL", "Sequelize", "Dotenv", "Jest & Supertest", "Sequelize", "Midtrans."],
+    tech: ["React Native", "Redux", "Async Storage", "Barcode Scanner", "Expo", "React", "Redux", "Amazon S3 EC2 & RDS", "Axios", "Bcrypt", "Cors", "ExpressJS", "Google-auth-library", "JWT", "PostgreSQL", "Sequelize", "Dotenv", "Jest & Supertest", "Sequelize", "Midtrans."],
     year: "2021",
     image: "/images/projects/go_grocery.png",
   },

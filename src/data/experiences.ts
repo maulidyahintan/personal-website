@@ -4,7 +4,7 @@ export const experiences: Experience[] = [
   {
     role: "Frontend Developer",
     company: "PT. Elektronik Distribusi Otomatisasi Terkemuka (eDOT)",
-    period: "June 2021 - Present",
+    period: "June 2021 - Mei 2026",
     description:
       "Build a wide range of digital products—from web applications and admin dashboards to cross-platform mobile apps and superapps (social media, food ordering, transportation, e-commerce, and chat). Focus on creating scalable, real-time, and user-centered solutions by leveraging reusable components, clean architecture, and thoughtful UI implementation. I also develop AI-powered features and real-time systems to enhance user experience, while ensuring performance, accessibility, and maintainable code.",
     tech: ["Next.js", "React", "TypeScript", "JavaScript", "Tailwind CSS", "TaroJS", "Socket.io", "Firebase", "TailwindCSS", "REST API", "React Testing Library", "Jest", "React Context", "Redux", "Microservices"],
