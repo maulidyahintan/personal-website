@@ -2,6 +2,15 @@ import type { Project } from "@/data/types";
 
 export const projects: Project[] = [
   {
+    name: "Kang Cetak",
+    description:
+      "Landing page for a professional digital printing company in Jakarta, featuring a full product catalog, pricing tiers, and SEO optimization for event and corporate printing services.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Radix UI", "SEO"],
+    year: "2026",
+    link: "https://kang-cetak.vercel.app",
+    image: "/images/projects/kangcetak.png",
+  },
+  {
     name: "Gemini Chat Bot",
     description:
       "A conversational web application powered by Google Gemini API, enabling users to interact with an AI assistant in real time.",
@@ -9,14 +18,14 @@ export const projects: Project[] = [
     year: "2026",
     image: "/images/projects/gemini_chat_bot.png",
   },
-  {
-    name: "Smart CLI Agent",
-    description:
-      "A terminal-based AI assistant that allows users to communicate with AI directly from the command line",
-    tech: ["Claude Agent SDK", "Warp Oz", "Node.js"],
-    year: "2026",
-    image: "/images/projects/smart_cli_agent.png",
-  },
+  // {
+  //   name: "Smart CLI Agent",
+  //   description:
+  //     "A terminal-based AI assistant that allows users to communicate with AI directly from the command line",
+  //   tech: ["Claude Agent SDK", "Warp Oz", "Node.js"],
+  //   year: "2026",
+  //   image: "/images/projects/smart_cli_agent.png",
+  // },
   {
     name: "Company Platform (eSuite)",
     description:
