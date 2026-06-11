@@ -1,4 +1,4 @@
-export const CV_FILE_PATH = "/cv/CV_Maulidyah_Intan_FE.pdf";
+export const CV_FILE_PATH = "/cv/CV_Maulidyah_Intan.pdf";
 
 export function downloadCV() {
     if (globalThis.window === undefined) {
@@ -7,7 +7,7 @@ export function downloadCV() {
 
     const anchor = document.createElement("a");
     anchor.href = CV_FILE_PATH;
-    anchor.download = "CV_Maulidyah_Intan_FE.pdf";
+    anchor.download = "CV_Maulidyah_Intan.pdf";
     anchor.rel = "noopener noreferrer";
     document.body.appendChild(anchor);
     anchor.click();
