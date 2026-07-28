@@ -2,6 +2,15 @@ import type { Project } from "@/data/types";
 
 export const projects: Project[] = [
   {
+    name: "Techku House",
+    description:
+      "Developed a modern, responsive corporate website for TechKuHouse to showcase its IT services and strengthen its online presence. Built with a focus on performance, clean UI/UX, SEO best practices, and seamless responsiveness across desktop and mobile devices.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Tailwind CSS", "SEO"],
+    year: "2026",
+    link: "https://www.techkuhouse.id",
+    image: "/images/projects/techkuhouse.png",
+  },
+  {
     name: "Kang Cetak",
     description:
       "Landing page for a professional digital printing company in Jakarta, featuring a full product catalog, pricing tiers, and SEO optimization for event and corporate printing services.",
