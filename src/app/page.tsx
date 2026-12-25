@@ -1,42 +1,24 @@
-"use client";
-
+import { JsonLd } from "@/components/JsonLd";
 import { AboutSection } from "@/components/sections/about";
 import { ExperienceSection } from "@/components/sections/experience";
 import { FooterSection } from "@/components/sections/footer";
 import { HeroSection } from "@/components/sections/hero";
 import { ProjectsSection } from "@/components/sections/projects";
-import { useEffect } from "react";
+import { SITE_URL } from "@/lib/site";
+import { buildProfileJsonLd } from "@/lib/structured-data";
 
 export default function Home() {
-  useEffect(() => {
-    const updateCursorGlow = (event: MouseEvent) => {
-      document.documentElement.style.setProperty("--cursor-x", `${event.clientX}px`);
-      document.documentElement.style.setProperty("--cursor-y", `${event.clientY}px`);
-    };
-
-    globalThis.addEventListener("mousemove", updateCursorGlow);
-
-    return () => {
-      globalThis.removeEventListener("mousemove", updateCursorGlow);
-    };
-  }, []);
-
   return (
-    <div className="cursor-glow min-h-dvh bg-background text-text-primary lg:h-dvh lg:overflow-hidden">
-      <div className="mx-auto flex h-full w-full max-w-350 flex-col lg:flex-row">
-        <aside className="w-full lg:h-dvh lg:w-[42%] lg:overflow-hidden">
-          <div className="flex h-full flex-col">
-            <HeroSection />
-          </div>
-        </aside>
+    <div className="mx-auto w-full max-w-350 px-5 sm:px-8 md:px-12 lg:flex lg:justify-between lg:gap-16 lg:px-16">
+      <JsonLd data={buildProfileJsonLd(SITE_URL)} />
+      <HeroSection />
 
-        <main id="content-pane" className="w-full lg:h-dvh lg:w-[58%] lg:overflow-y-auto">
-          <AboutSection />
-          <ExperienceSection />
-          <ProjectsSection />
-          <FooterSection />
-        </main>
-      </div>
+      <main id="content" tabIndex={-1} className="outline-none lg:w-[58%] lg:py-24">
+        <AboutSection />
+        <ExperienceSection />
+        <ProjectsSection />
+        <FooterSection />
+      </main>
     </div>
   );
 }

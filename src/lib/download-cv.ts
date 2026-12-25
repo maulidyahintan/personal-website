@@ -1,15 +1,5 @@
-export const CV_FILE_PATH = "/cv/CV_Maulidyah_Intan.pdf";
-
-export function downloadCV() {
-    if (globalThis.window === undefined) {
-        return;
-    }
-
-    const anchor = document.createElement("a");
-    anchor.href = CV_FILE_PATH;
-    anchor.download = "CV_Maulidyah_Intan.pdf";
-    anchor.rel = "noopener noreferrer";
-    document.body.appendChild(anchor);
-    anchor.click();
-    anchor.remove();
-}
+/** Name the CV is saved as; also its served file name. Change it whenever the CV changes so caches never serve an old copy. */
+export const CV_FILE_NAME = "CV_Maulidyah_Intan_P_Software_Engineer.pdf";
+export const CV_FILE_PATH = `/cv/${CV_FILE_NAME}`;
+/** Earlier CV URL, kept as a redirect so links already shared keep working. */
+export const LEGACY_CV_FILE_PATH = "/cv/CV_Maulidyah_Intan.pdf";

@@ -1,4 +1,4 @@
-export function GitHubIcon({ className }: { className?: string }) {
+export function GitHubIcon({ className }: Readonly<{ className?: string }>) {
     return (
         <svg
             xmlns="http://www.w3.org/2000/svg"
