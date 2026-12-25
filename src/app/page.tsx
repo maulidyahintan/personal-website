@@ -3,6 +3,7 @@ import { AboutSection } from "@/components/sections/about";
 import { ExperienceSection } from "@/components/sections/experience";
 import { FooterSection } from "@/components/sections/footer";
 import { HeroSection } from "@/components/sections/hero";
+import { LearnSection } from "@/components/sections/learn";
 import { ProjectsSection } from "@/components/sections/projects";
 import { SITE_URL } from "@/lib/site";
 import { buildProfileJsonLd } from "@/lib/structured-data";
@@ -17,6 +18,7 @@ export default function Home() {
         <AboutSection />
         <ExperienceSection />
         <ProjectsSection />
+        <LearnSection />
         <FooterSection />
       </main>
     </div>

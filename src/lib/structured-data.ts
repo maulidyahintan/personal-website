@@ -21,7 +21,7 @@ export function buildProfileJsonLd(siteUrl: string): JsonLdObject {
         email: `mailto:${SITE_CONFIG.email}`,
         address: { "@type": "PostalAddress", addressCountry: SITE_CONFIG.country },
         knowsAbout: SITE_CONFIG.skills,
-        sameAs: [SITE_CONFIG.githubUrl, SITE_CONFIG.linkedInUrl],
+        sameAs: [SITE_CONFIG.githubUrl, SITE_CONFIG.linkedInUrl, SITE_CONFIG.lynkUrl],
       },
       {
         "@type": "WebSite",

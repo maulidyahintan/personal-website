@@ -33,6 +33,7 @@ export const SITE_CONFIG = {
   email: "maulyintan88@gmail.com",
   githubUrl: "https://github.com/maulidyahintan/",
   linkedInUrl: "https://www.linkedin.com/in/maulidyahintan/",
+  lynkUrl: "https://lynk.id/maulidyahintan",
   keywords: [
     "Maulidyah Intan",
     "Software Engineer",

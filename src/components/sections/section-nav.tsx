@@ -6,6 +6,7 @@ export const NAV_ITEMS = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "learn", label: "Learn With Me" },
   { id: "footer", label: "Work With Me" },
 ] as const;
 

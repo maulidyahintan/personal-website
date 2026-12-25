@@ -48,6 +48,14 @@ export type Project = {
     isFeatured?: boolean;
 };
 
+/** A kind of learning material offered on the Lynk page. */
+export type LearningResource = {
+    title: string;
+    description: string;
+    /** Short label next to the title, e.g. "Free". */
+    badge?: string;
+};
+
 export type Article = {
     title: string;
     date: string;
